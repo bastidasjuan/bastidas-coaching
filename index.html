@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bastidas Coaching | Elite Fitness</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-zinc-950 text-white font-sans scroll-smooth">
+
+    <nav class="flex justify-between items-center p-6 bg-zinc-900/80 backdrop-blur-md sticky top-0 z-50 border-b border-zinc-800">
+        <div class="text-2xl font-bold tracking-tighter text-orange-500 uppercase italic">Bastidas<span class="text-white">Coaching</span></div>
+        <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-bold">
+            <a href="#" class="hover:text-orange-500 transition">Inicio</a>
+            <a href="#servicios" class="hover:text-orange-500 transition">Servicios</a>
+            <a href="#nosotros" class="hover:text-orange-500 transition">Sobre mí</a>
+            <a href="https://wa.me/526674865469?text=Hola,%20vi%20tu%20página%20y%20me%20interesa%20tu%20asesoría%20fitness" 
+               target="_blank" 
+               class="bg-orange-500 px-5 py-2 rounded-full text-black hover:bg-orange-400 transition flex items-center gap-2">
+               <i class="fab fa-whatsapp"></i> Contacto
+            </a>
+        </div>
+    </nav>
+
+    <header class="relative h-[80vh] flex items-center justify-center overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070" 
+             class="absolute inset-0 w-full h-full object-cover opacity-30" alt="Background">
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-6xl md:text-8xl font-black uppercase italic leading-none">Bastidas <br><span class="text-orange-500">Coaching</span></h1>
+            <p class="mt-6 text-xl text-zinc-400 max-w-2xl mx-auto italic">Entrenamiento de alto rendimiento y nutrición en Culiacán.</p>
+            <div class="mt-10">
+                <a href="https://wa.me/526674865469?text=Hola,%20me%20gustaría%20empezar%20el%20cambio%20con%20tu%20asesoría" 
+                   target="_blank" 
+                   class="px-10 py-4 bg-orange-500 text-black font-black rounded-sm hover:bg-white transition duration-300 uppercase italic">
+                   Empezar el cambio
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="nosotros" class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="w-full md:w-1/2">
+                <div class="border-4 border-orange-500 p-2">
+                    <img src="mifoto.jpg" alt="Coach Bastidas" class="w-full h-[500px] object-cover bg-zinc-800">
+                </div>
+            </div>
+            <div class="w-full md:w-1/2">
+                <h2 class="text-5xl font-black uppercase italic mb-6 text-orange-500">Bastidas <span class="text-white">Coaching</span></h2>
+                <p class="text-zinc-400 text-lg mb-6 leading-relaxed">
+                    Como estudiante de negocios y apasionado del fitness, entiendo que la disciplina en el gimnasio se traduce en éxito en la vida. Mi enfoque combina ciencia del entrenamiento con planes realistas.
+                </p>
+                <div class="space-y-4">
+                    <div class="flex items-center gap-4"><i class="fas fa-check-circle text-orange-500 text-xl"></i> <span>Especialista en Hipertrofia</span></div>
+                    <div class="flex items-center gap-4"><i class="fas fa-check-circle text-orange-500 text-xl"></i> <span>Asesoría en Culiacán y Online</span></div>
+                    <div class="flex items-center gap-4"><i class="fas fa-check-circle text-orange-500 text-xl"></i> <span>Resultados 100% Personalizados</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios" class="py-24 bg-zinc-900 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-center text-4xl font-black uppercase italic mb-16">Mis <span class="text-orange-500">Servicios</span></h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 bg-zinc-950 border-t-4 border-orange-500">
+                    <i class="fas fa-dumbbell text-4xl text-orange-500 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4 uppercase">Hipertrofia</h3>
+                    <p class="text-zinc-500">Rutinas enfocadas en ganar masa muscular de forma estética y funcional.</p>
+                </div>
+                <div class="p-8 bg-zinc-950 border-t-4 border-orange-500">
+                    <i class="fas fa-apple-whole text-4xl text-orange-500 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4 uppercase">Nutrición</h3>
+                    <p class="text-zinc-500">Cálculo de macros y planes de alimentación que sí puedes seguir.</p>
+                </div>
+                <div class="p-8 bg-zinc-950 border-t-4 border-orange-500">
+                    <i class="fas fa-users text-4xl text-orange-500 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4 uppercase">Comunidad</h3>
+                    <p class="text-zinc-500">Forma parte del equipo y mantén la motivación al máximo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto" class="py-12 text-center border-t border-zinc-800">
+        <div class="mb-6 flex justify-center gap-8 text-3xl">
+            <a href="https://www.instagram.com/_juan.bastidass" target="_blank" class="hover:text-orange-500 transition text-pink-600 hover:text-orange-500">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/share/17xsrYKGuD/?mibextid=wwXIfr" target="_blank" class="hover:text-orange-500 transition text-blue-600 hover:text-orange-500">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://wa.me/526674865469" target="_blank" class="hover:text-orange-500 transition text-green-500 hover:text-orange-500">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+        </div>
+        <p class="text-zinc-500 uppercase tracking-widest text-sm italic">© 2026 Bastidas Coaching - Culiacán, Sinaloa</p>
+    </footer>
+
+</body>
+</html>
